@@ -20,6 +20,9 @@ ro.crdroid.build.version               u:object_r:custom_version_prop:s0
 ro.crdroid.display.version             u:object_r:custom_version_prop:s0
 ro.crdroid.version                     u:object_r:custom_version_prop:s0
 
+# Custom version (descartes)
+ro.descartes.                          u:object_r:custom_version_prop:s0
+
 # Custom version (lineage)
 ro.lineage.version                     u:object_r:custom_version_prop:s0
 ro.lineage.display.version             u:object_r:custom_version_prop:s0
